@@ -5,12 +5,12 @@
     <link>https://github.io/</link>
     <description>Edizione oraria delle notizie locali</description>
     <language>it-it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:38:05 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:30:29 +0100</lastBuildDate>
     <item>
-      <title>Notiziario delle ore 07:00</title>
-      <guid isPermaLink="false">notiziario-202611290638</guid>
-      <pubDate>Sun, 29 Nov 2026 06:38:05 +0100</pubDate>
-      <enclosure url="https://github.io/notiziario.mp3?v=202611290638" length="605952" type="audio/mpeg" />
+      <title>Notiziario delle ore 08:00</title>
+      <guid isPermaLink="false">notiziario-202611290730</guid>
+      <pubDate>Sun, 29 Nov 2026 07:30:29 +0100</pubDate>
+      <enclosure url="https://github.io/notiziario.mp3?v=202611290730" length="595728" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
